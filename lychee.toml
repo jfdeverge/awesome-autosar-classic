@@ -2,10 +2,10 @@
 # https://github.com/lycheeverse/lychee/blob/master/lychee.example.toml
 # Run locally: lychee --config lychee.toml README.md CONTRIBUTING.md
 
-# Hosts that reject every automated request, including deliberately invalid
-# paths: a real URL and a bogus one return the same status (401/403/503/timeout),
-# so CI cannot detect link rot there. Verified against bogus paths per host.
 exclude = [
+  # Hosts that reject every automated request, including paths that cannot
+  # exist: a real URL and a bogus one return the same 401/403/503 or time out,
+  # so CI cannot detect link rot there. Verified per host with a bogus path.
   '^https://(www\.)?iso\.org/',            # 403 for every path
   '^https://link\.springer\.com/',         # 503 for every path
   '^https://www\.asam\.net/',              # connection timeout, no HTTP response
@@ -18,6 +18,11 @@ exclude = [
   '^https://www\.isystem\.com/',           # 301 -> tasking.com -> 401
   '^https://www\.mathworks\.com/',         # 403 for every path
   '^https://www\.reddit\.com/',            # 403 to non-browser clients
+
+  # Alive and checkable from a normal network (real path 200, bogus path 404),
+  # but Cloudflare answers 403 to GitHub-hosted runner IPs. Excluded only so
+  # CI stays green; verify changes to this link by hand.
+  '^https://embetronicx\.com/',
 ]
 
 timeout = 25
