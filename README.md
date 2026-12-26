@@ -1,6 +1,7 @@
 # Awesome AUTOSAR Classic Platform
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![Links](https://github.com/jfdeverge/awesome-autosar-classic/actions/workflows/links.yml/badge.svg)](https://github.com/jfdeverge/awesome-autosar-classic/actions/workflows/links.yml)
 [![License: CC0 1.0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
 
