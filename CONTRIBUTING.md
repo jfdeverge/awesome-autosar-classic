@@ -13,6 +13,7 @@ Thanks for helping make this list better. PRs are reviewed for accuracy and rele
 - Dead projects with no public repository or documentation, or links behind a login wall.
 - Marketing pages with no technical content.
 - Duplicates of an existing entry under a different name.
+- The same URL listed in more than one section. A project that fits several areas belongs under the one where a reader would look for it; the description should mention the other aspects. Repeating a link across sections inflates the list without adding information and breaks a reader's trust in the count.
 
 ## Entry format
 
@@ -21,6 +22,7 @@ Thanks for helping make this list better. PRs are reviewed for accuracy and rele
 ```
 
 - One entry per line, `-` bullet, exactly one link per entry.
+- Each URL appears exactly once in the whole list. CI does not enforce this yet; reviewers do.
 - Description: factual, one sentence, no superlatives, no "revolutionary" or "world-class".
 - Mention the license when it materially affects reuse (GPL-2.0, Apache-2.0, commercial).
 - Keep a section's entries grouped sensibly; alphabetical order is preferred where the section has no natural grouping (open source, tooling).

@@ -5,7 +5,7 @@
 [![License: CC0 1.0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
 
-> A curated list of awesome AUTOSAR Classic Platform frameworks, libraries, resources, and shiny things. Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
+> A curated list of awesome AUTOSAR Classic Platform frameworks, libraries, resources, and shiny things. Inspired by the awesome list thing; see [Related Awesome Lists](#-related-awesome-lists).
 
 [AUTOSAR](https://www.autosar.org/) (AUTomotive Open System ARchitecture) is a worldwide development partnership of vehicle manufacturers, suppliers, and software/tool vendors. The **Classic Platform (CP)** is the statically configured, safety-oriented software architecture that runs directly on microcontrollers: application Software Components (SWCs) on top of a Runtime Environment (RTE), a layered Basic Software (BSW) stack, and a real-time OS derived from OSEK/VDX.
 
@@ -54,7 +54,7 @@ This list focuses on **AUTOSAR Classic**: BSW stacks, RTE/OS implementations, AR
 - [Arctic Core (arccore)](https://github.com/inniyah/arccore) - Historical mirror of Arctic Core, the open-source AUTOSAR embedded platform from which several forks derive.
 - [AS (autoas/as)](https://github.com/autoas/as) - Actively developed open-source AUTOSAR 4.4 BSW, MCU ports, and PC tooling, with a commercial-license requirement for production use.
 - [Eclipse OpenBSW](https://github.com/eclipse-openbsw/openbsw) - Code-first C++ basic software platform for automotive microcontrollers; works standalone and with AUTOSAR add-ons (RTE, ARXML, diagnostics). Apache-2.0.
-- [AUTRA](https://github.com/g1331/autra) - Classic AUTOSAR R24-11 base software stack (38 BSW/MCAL modules plus RTE) with a Rust visual configurator and headless CLI, DBC/LDF/ARXML round-tripping, E2E and UDS support, and a deterministic virtual ECU that runs the generated C99 stack on a preemptive FreeRTOS SC1 kernel for host SIL. Apache-2.0.
+- [AUTRA](https://github.com/g1331/autra) - Early-stage Classic AUTOSAR R24-11 base software stack (38 BSW/MCAL modules plus RTE) with a Rust visual configurator and headless CLI, DBC/LDF/ARXML round-tripping, E2E and UDS support, and a deterministic virtual ECU that runs the generated C99 stack on a preemptive FreeRTOS SC1 kernel for host SIL. Apache-2.0; young project, no production track record yet.
 - [Ain Shams Communication Stack](https://github.com/asusar/communication-stack) - University open-source implementation of the AUTOSAR COM stack (Apache-2.0, archived reference code).
 - [Autosar-Configurator](https://github.com/DD-Silence/Autosar-Configurator) - GUI for ECU configuration, consistency checking, and code generation (GPL-3.0).
 - [My_AUTOSAR_Project](https://github.com/leduynguyen/My_AUTOSAR_Project) - End-to-end example AUTOSAR project integrating OS, RTE, COM, and MCAL concepts; useful as a reading reference.
@@ -276,6 +276,7 @@ Contributions are welcome. Read the [contribution guidelines](CONTRIBUTING.md) f
 - One entry per line: `- [Name](https://example.com) - Description ending with a period.`
 - Entries must be relevant to AUTOSAR **Classic** (or explicitly point at a CP boundary such as SOME/IP gateways).
 - Prefer open specifications, maintained open-source projects, and tools with public documentation.
+- Link each project once, under its best-fitting section. A project that spans several areas gets one entry covering all of them, not one entry per section.
 - CI runs [lychee](https://github.com/lycheeverse/lychee) on every PR (see `.github/workflows/links.yml`); the check must pass.
 - Keep descriptions factual; no marketing copy.
 - Keep the list sorted where a section says so, and add new sections only when they clearly earn their place.
