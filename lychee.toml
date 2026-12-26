@@ -23,12 +23,25 @@ exclude = [
   # but Cloudflare answers 403 to GitHub-hosted runner IPs. Excluded only so
   # CI stays green; verify changes to this link by hand.
   '^https://embetronicx\.com/',
+
+  # Origin answers 500 intermittently for every path: five consecutive local
+  # requests returned 200, 500, 500, 500, 200 for the same URL, and a bogus
+  # path also 500s. Retries cannot fix an origin that flakes at random, and a
+  # 500 here does not mean the link moved. Verify by hand.
+  '^https://(www\.)?intrepidcs\.com/',
 ]
 
-timeout = 25
-max_retries = 2
-max_concurrency = 16
-host_concurrency = 4
+# Generous retries with a slow minimum wait: several link targets answer 403
+# or time out when hit concurrently from cloud IPs, then succeed on retry.
+# Observed on misra.org.uk (403), piembsystech.com and embedclogic.com
+# (timeouts); each is alive and 404s a bogus path, so they are retried, not
+# excluded.
+timeout = 30
+max_retries = 4
+retry_wait_time = 5
+max_concurrency = 8
+host_concurrency = 1
+host_request_interval = "1s"
 include_fragments = "anchor-only"
 accept = ["200..=299", "429"]
 
