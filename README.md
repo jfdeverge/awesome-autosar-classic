@@ -1,6 +1,7 @@
 # Awesome AUTOSAR Classic Platform
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![Links](https://github.com/jfdeverge/awesome-autosar-classic/actions/workflows/links.yml/badge.svg)](https://github.com/jfdeverge/awesome-autosar-classic/actions/workflows/links.yml)
 [![License: CC0 1.0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
 
@@ -53,6 +54,7 @@ This list focuses on **AUTOSAR Classic**: BSW stacks, RTE/OS implementations, AR
 - [Arctic Core (arccore)](https://github.com/inniyah/arccore) - Historical mirror of Arctic Core, the open-source AUTOSAR embedded platform from which several forks derive.
 - [AS (autoas/as)](https://github.com/autoas/as) - Actively developed open-source AUTOSAR 4.4 BSW, MCU ports, and PC tooling, with a commercial-license requirement for production use.
 - [Eclipse OpenBSW](https://github.com/eclipse-openbsw/openbsw) - Code-first C++ basic software platform for automotive microcontrollers; works standalone and with AUTOSAR add-ons (RTE, ARXML, diagnostics). Apache-2.0.
+- [AUTRA](https://github.com/g1331/autra) - Classic AUTOSAR R24-11 base software stack (38 BSW/MCAL modules plus RTE) with a Rust visual configurator and headless CLI, DBC/LDF/ARXML round-tripping, E2E and UDS support, and a deterministic virtual ECU that runs the generated C99 stack on a preemptive FreeRTOS SC1 kernel for host SIL. Apache-2.0.
 - [Ain Shams Communication Stack](https://github.com/asusar/communication-stack) - University open-source implementation of the AUTOSAR COM stack (Apache-2.0, archived reference code).
 - [Autosar-Configurator](https://github.com/DD-Silence/Autosar-Configurator) - GUI for ECU configuration, consistency checking, and code generation (GPL-3.0).
 - [My_AUTOSAR_Project](https://github.com/leduynguyen/My_AUTOSAR_Project) - End-to-end example AUTOSAR project integrating OS, RTE, COM, and MCAL concepts; useful as a reading reference.
