@@ -29,8 +29,19 @@ Thanks for helping make this list better. PRs are reviewed for accuracy and rele
 
 1. Check the link returns `200` (or a deliberate redirect target).
 2. Confirm the project/product still exists and is maintained; note archived status in the description if relevant.
-3. Confirm every URL you add resolves for a logged-out browser.
-4. Keep the diff focused: adding entries, fixing links, sharpening descriptions. Section changes need justification in the PR text.
+3. Keep the diff focused: adding entries, fixing links, sharpening descriptions. Section changes need justification in the PR text.
+
+## Link check
+
+Every PR and push to `main` runs the [Links workflow](.github/workflows/links.yml), which uses [lychee](https://github.com/lycheeverse/lychee) to check every URL and every in-document anchor. The build fails when a link is broken, so fix it before requesting review.
+
+Run the same check locally:
+
+```sh
+lychee --config lychee.toml README.md CONTRIBUTING.md
+```
+
+`lychee.toml` holds the shared settings. If a site blocks all automated clients — it answers the same 401/403/503 or times out for a URL that cannot exist — add it to `exclude` with a comment naming the observed behaviour, and confirm the link by hand.
 
 ## License of contributions
 
